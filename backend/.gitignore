@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+reqmanager.db
+data/*.db
+storage/documents/*
+storage/generated/*
+!storage/documents/.gitkeep
+!storage/generated/.gitkeep

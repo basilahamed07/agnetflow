@@ -1,0 +1,33 @@
+# Editor and OS files
+.DS_Store
+.vscode/
+
+# Local virtual environments
+env/
+.venv/
+venv/
+
+# Backend environment and caches
+backend/.env
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+# Backend generated data
+backend/reqmanager.db
+backend/test.db
+backend/data/*.db
+backend/storage/documents/*
+backend/storage/generated/*
+!backend/storage/documents/.gitkeep
+!backend/storage/generated/.gitkeep
+
+# Frontend environment and build artifacts
+frontend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+/env
